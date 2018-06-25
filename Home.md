@@ -12,4 +12,5 @@ http://www.maastaar.net/fuse/linux/filesystem/c/2016/05/21/writing-a-simple-file
 FAT-Filesystem:
 
 http://www.tavi.co.uk/phobos/fat.html
+
 https://www.lowlevel.eu/wiki/Ausgabe_4#Das_FAT12-Dateisystem
